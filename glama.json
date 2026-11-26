@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "deepakshe"
+  ],
+  "name": "sam-gov-opportunity-monitor-mcp-api",
+  "description": "Monitor federal contract opportunities, solicitations, and pre-solicitation notices published on SAM.gov. Export defense and civilian contracting leads to JSON & CSV. Zero proxies. Zapier ready. PPE ($0.003/record with 10 free preview items)."
+}
